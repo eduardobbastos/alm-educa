@@ -2178,6 +2178,165 @@ form input:focus {
    RODAPÉ INSTITUCIONAL OFICIAL ALM EDUCA (ESTILO MBA SMS)
    Branco Translúcido, Alto Contraste & Identidade Oficial
    ============================================================ */
+/* ============================================================
+   CARD DE CROSS-SELL PARA A OUTRA LANDING PAGE
+   ============================================================ */
+.port-stage.stage-cross-sell {
+  padding-bottom: 20px;
+}
+
+.port-cross-sell-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  width: min(600px, 100%);
+  margin: 0 auto;
+}
+
+.port-cross-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 30px;
+  background: var(--bg-card);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  border-radius: var(--radius);
+  overflow: hidden;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.port-cross-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 85% 0%, rgba(0, 229, 255, 0.16) 0%, transparent 62%);
+  opacity: 0;
+  transition: opacity var(--transition);
+  pointer-events: none;
+}
+
+.port-cross-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--alm-gold-light);
+  box-shadow: 0 0 34px rgba(212, 155, 40, 0.32), var(--shadow);
+}
+
+.port-cross-card:hover::before {
+  opacity: 1;
+}
+
+.port-cross-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  color: var(--alm-cyan-neon);
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.38);
+  border-radius: 30px;
+  padding: 5px 14px;
+}
+
+.port-cross-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.port-cross-title {
+  font-family: var(--font-heading);
+  font-size: 1.32rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.port-cross-desc {
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--text-muted);
+}
+
+.port-cross-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.port-cross-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+}
+
+.port-cross-stat strong {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--alm-gold-light);
+  line-height: 1.2;
+}
+
+.port-cross-stat span {
+  font-size: 0.67rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-dim);
+}
+
+.port-cross-cta {
+  margin-top: auto;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--alm-gold-light);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.port-cross-card:hover .port-cross-cta {
+  color: var(--alm-cyan-neon);
+  transform: translateX(4px);
+}
+
+@media (max-width: 560px) {
+  .port-cross-card {
+    padding: 24px 20px;
+    gap: 12px;
+  }
+  .port-cross-eyebrow {
+    font-size: 0.64rem;
+    letter-spacing: 0.6px;
+    padding: 4px 12px;
+  }
+  .port-cross-title {
+    font-size: 1.14rem;
+  }
+  .port-cross-desc {
+    font-size: 0.86rem;
+  }
+  .port-cross-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .port-cross-stat strong {
+    font-size: 0.88rem;
+  }
+  .port-cross-stat span {
+    font-size: 0.6rem;
+    letter-spacing: 0.2px;
+  }
+}
+
 .site-footer {
   width: 100%;
   position: relative;

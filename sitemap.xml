@@ -2,43 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  
-  <!-- MBA SMS - Landing Page Principal -->
+
+  <!-- Hub de Cursos - Pagina Principal -->
   <url>
     <loc>https://cursos.almeduca.com/</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://cursos.almeduca.com/assets/offshore_bg.jpg</image:loc>
-      <image:title>MBA SMS na Indústria de Petróleo e Gás Natural - ALM Educa e Faculdade Anhanguera</image:title>
+      <image:loc>https://cursos.almeduca.com/assets/share_card.jpg</image:loc>
+      <image:title>Pos-Graduacoes ALM Educa e Faculdade Anhanguera</image:title>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/wwKsy1kv8WA/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Apresentação Oficial do MBA SMS na Indústria de Petróleo e Gás Natural</video:title>
-      <video:description>Conheça a pós-graduação lato sensu em SMS da ALM Educa e Faculdade Anhanguera com Curso Aprovado pelo MEC.</video:description>
-      <video:player_loc>https://www.youtube.com/embed/wwKsy1kv8WA</video:player_loc>
-      <video:publication_date>2026-09-01T08:00:00-03:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
   </url>
 
-  <!-- MBA SMS - Rota dedicada /mba-sms/ -->
+  <!-- MBA SMS na Industria de Petroleo e Gas Natural -->
   <url>
     <loc>https://cursos.almeduca.com/mba-sms/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://cursos.almeduca.com/assets/offshore_bg.jpg</image:loc>
-      <image:title>MBA SMS na Indústria de Petróleo e Gás Natural - ALM Educa</image:title>
+      <image:title>MBA SMS na Industria de Petroleo e Gas Natural - ALM Educa e Faculdade Anhanguera</image:title>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/kZYaQ5lTNLU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Apresentacao Oficial do MBA SMS na Industria de Petroleo e Gas Natural</video:title>
+      <video:description>Conheca a pos-graduacao lato sensu em SMS da ALM Educa e Faculdade Anhanguera com Curso Aprovado pelo MEC.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/kZYaQ5lTNLU</video:player_loc>
+      <video:publication_date>2026-12-16T08:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 
-  <!-- Gestão Portuária e Fluxos Logísticos -->
+  <!-- Gestao Portuaria e Fluxos Logisticos -->
   <url>
     <loc>https://cursos.almeduca.com/portos/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
