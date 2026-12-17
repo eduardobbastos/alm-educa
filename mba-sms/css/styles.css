@@ -323,6 +323,108 @@ img {
   text-shadow: 0 2px 20px rgba(0, 0, 0, 0.8);
 }
 
+/* ============================================================
+   SELO DE DUPLA CHANCELA NO HERO (ALM + ANHANGUERA)
+   ============================================================ */
+.hero-chancela-seal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  max-width: 760px;
+  margin: 22px auto 26px;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(229, 181, 94, 0.55);
+  border-radius: 14px;
+  box-shadow: 0 0 26px rgba(229, 181, 94, 0.22), 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.chancela-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chancela-logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.chancela-logo-alm {
+  height: 42px;
+}
+
+.chancela-logo-anhanguera {
+  height: 26px;
+}
+
+.chancela-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.chancela-label {
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #94A3B8;
+}
+
+.chancela-name {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #002B49;
+}
+
+.chancela-plus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  align-self: center;
+  margin-top: 4px;
+  color: var(--alm-gold-dark);
+}
+
+.chancela-plus-line {
+  width: 14px;
+  height: 1px;
+  background: rgba(0, 43, 73, 0.25);
+}
+
+.chancela-plus-icon {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--alm-gold-dark);
+}
+
+.chancela-mec-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #002B49 0%, #001726 100%);
+  border: 1px solid var(--alm-gold);
+  border-radius: 30px;
+  padding: 7px 15px;
+  box-shadow: 0 0 16px rgba(229, 181, 94, 0.35);
+  white-space: nowrap;
+}
+
+.chancela-mec-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
 .hero-subtitle {
   font-size: 1.2rem;
   color: var(--alm-text-muted);
@@ -789,7 +891,7 @@ img {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 35px;
-  align-items: center;
+  align-items: stretch;
 }
 
 .offer-details-box {
@@ -800,25 +902,182 @@ img {
   box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
 }
 
-.badge-blackfriday {
-  background: #000000;
-  border: 1px solid var(--alm-gold);
-  color: var(--alm-gold);
+/* BADGE GENÉRICO DE PAGAMENTO */
+.badge-payment {
+  background: rgba(0, 229, 255, 0.12);
+  border: 1px solid var(--alm-cyan-neon);
+  color: var(--alm-cyan-neon);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.8px;
-  padding: 6px 16px;
-  border-radius: 20px;
-  display: inline-block;
-  box-shadow: 0 0 15px rgba(229, 181, 94, 0.4);
+  padding: 7px 18px;
+  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
 }
 
-.price-old {
-  font-size: 1rem;
+/* BADGE VERDE (INÍCIO IMEDIATO) */
+.badge-green {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid #10B981;
+  color: #34D399;
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.35);
+}
+
+.pulse-dot-green {
+  background: #10B981;
+  box-shadow: 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: pulseGreen 2s infinite;
+}
+
+@keyframes pulseGreen {
+  0%   { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70%  { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* DESTAQUE VERDE DE INÍCIO IMEDIATO */
+.highlight-box-green {
+  grid-column: 1 / -1;
+  align-items: center;
+  text-align: center;
+  border-color: #10B981 !important;
+  background: rgba(16, 185, 129, 0.1) !important;
+  box-shadow: 0 0 18px rgba(16, 185, 129, 0.25);
+}
+
+.highlight-box-green strong {
+  color: #34D399 !important;
+}
+
+/* ETIQUETA DE INÍCIO IMEDIATO NA OFERTA */
+.immediate-start-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid #10B981;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 14px 0 22px;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: #D1FAE5;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.22);
+}
+
+.immediate-start-badge-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.immediate-start-badge strong {
+  color: #34D399;
+}
+
+/* BANNER DE INÍCIO IMEDIATO (SEÇÃO DO VÍDEO) */
+.immediate-start-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(16, 185, 129, 0.05) 100%);
+  border: 1px solid #10B981;
+  border-radius: 12px;
+  padding: 16px 22px;
+  margin-bottom: 24px;
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.2);
+}
+
+.immediate-start-banner-icon {
+  font-size: 1.9rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.immediate-start-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.immediate-start-banner-text strong {
+  font-size: 1.02rem;
+  color: #34D399;
+  letter-spacing: 0.3px;
+}
+
+.immediate-start-banner-text span {
+  font-size: 0.9rem;
+  color: #D1FAE5;
+  line-height: 1.5;
+}
+
+/* GRID DE FORMAS DE PAGAMENTO */
+.payment-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.payment-method-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  gap: 3px;
+  padding: 16px 10px;
+  height: 100%;
+  background: rgba(2, 9, 20, 0.75);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  border-radius: 10px;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.payment-method-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--alm-cyan-neon);
+  background: rgba(0, 229, 255, 0.08);
+  box-shadow: 0 0 22px rgba(0, 229, 255, 0.3);
+}
+
+.payment-method-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.payment-method-name {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.payment-method-note {
+  font-size: 0.76rem;
+  font-weight: 600;
   color: #94A3B8;
-  text-decoration: line-through;
-  margin-top: 14px;
-  display: block;
+}
+
+.payment-method-cta {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--alm-gold);
+  transition: color 0.2s;
+}
+
+.payment-method-card:hover .payment-method-cta {
+  color: #FFD580;
 }
 
 .price-installments {
@@ -839,19 +1098,6 @@ img {
   font-weight: 700;
   color: #E2E8F0;
   margin-bottom: 10px;
-}
-
-.price-economy-badge {
-  display: inline-block;
-  background: rgba(37, 211, 102, 0.15);
-  border: 1px solid #25D366;
-  color: #25D366;
-  font-size: 0.84rem;
-  font-weight: 800;
-  padding: 5px 12px;
-  border-radius: 6px;
-  margin-bottom: 20px;
-  box-shadow: 0 0 12px rgba(37, 211, 102, 0.25);
 }
 
 .coupon-box {
@@ -897,65 +1143,169 @@ img {
 }
 
 .form-card {
+  display: flex;
+  flex-direction: column;
   background: var(--alm-glass-inner);
   border: 1px solid rgba(0, 229, 255, 0.4);
-  padding: 35px;
+  padding: 32px;
   border-radius: 14px;
   box-shadow: 0 0 30px rgba(0, 229, 255, 0.15), 0 0 40px rgba(0, 0, 0, 0.6);
 }
 
-.form-card h3 {
-  font-size: 1.5rem;
-  color: #FFFFFF;
-  margin-bottom: 6px;
+.checkout-cta-card {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
-.form-group {
-  margin-bottom: 16px;
+.checkout-cta-card .cta-subheadline {
+  max-width: 460px;
 }
 
-.form-group label {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #FFFFFF;
-  margin-bottom: 6px;
+.checkout-cta-card .btn-cta-mega {
+  max-width: 520px;
 }
 
-.form-control {
-  width: 100%;
-  padding: 12px 14px;
-  background: rgba(2, 9, 20, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 6px;
-  font-size: 0.95rem;
-  color: #FFFFFF;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.form-control:focus {
-  outline: none;
-  border-color: var(--alm-cyan-neon);
-  box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
-}
-
-.btn-submit-form {
-  width: 100%;
-  background: linear-gradient(135deg, var(--alm-gold) 0%, var(--alm-gold-dark) 100%);
-  color: #030E1C !important;
-  border: none;
-  padding: 16px;
-  font-size: 1.05rem;
+/* ============================================================
+   CARD CTA DE CONVERSÃO DIRETA (GARANTA SUA VAGA)
+   ============================================================ */
+.cta-urgency-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
   font-weight: 800;
-  border-radius: 6px;
-  cursor: pointer;
-  box-shadow: 0 0 25px rgba(229, 181, 94, 0.4);
-  transition: all 0.25s;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #FCA5A5;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.55);
+  border-radius: 30px;
+  padding: 5px 14px;
+  margin-bottom: 14px;
 }
 
-.btn-submit-form:hover {
-  box-shadow: 0 0 35px rgba(229, 181, 94, 0.7);
-  transform: translateY(-2px);
+.pulse-dot-red {
+  background: #EF4444;
+  box-shadow: 0 0 0 rgba(239, 68, 68, 0.7);
+  animation: pulseRed 1.8s infinite;
+}
+
+@keyframes pulseRed {
+  0%   { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.75); }
+  70%  { box-shadow: 0 0 0 9px rgba(239, 68, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.cta-headline {
+  font-size: clamp(1.45rem, 3vw, 1.85rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  margin-bottom: 10px !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--alm-gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cta-subheadline {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #CBD5E1;
+  margin-bottom: 18px;
+}
+
+.cta-subheadline strong {
+  color: var(--alm-gold);
+}
+
+/* BOTÃO MEGA DE CONVERSÃO */
+.btn-cta-mega {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 100%;
+  padding: 19px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #10B981 0%, #059669 55%, #047857 100%);
+  text-decoration: none !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18) inset,
+              0 0 30px rgba(16, 185, 129, 0.55),
+              0 10px 28px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  animation: ctaPulse 2.6s ease-in-out infinite;
+  cursor: pointer;
+}
+
+.btn-cta-mega:hover {
+  transform: translateY(-3px) scale(1.015);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3) inset,
+              0 0 45px rgba(16, 185, 129, 0.85),
+              0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(255,255,255,0.18) inset, 0 0 30px rgba(16,185,129,0.55), 0 10px 28px rgba(0,0,0,0.45); }
+  50%      { box-shadow: 0 0 0 1px rgba(255,255,255,0.28) inset, 0 0 48px rgba(16,185,129,0.9),  0 10px 28px rgba(0,0,0,0.45); }
+}
+
+.btn-cta-mega-shine {
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.45) 50%, transparent 100%);
+  transform: skewX(-18deg);
+  animation: ctaShine 3.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes ctaShine {
+  0%   { left: -60%; }
+  55%  { left: 130%; }
+  100% { left: 130%; }
+}
+
+.btn-cta-mega-main {
+  position: relative;
+  font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: #FFFFFF;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.btn-cta-mega-sub {
+  position: relative;
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.3px;
+}
+
+/* SELOS DE CONFIANÇA */
+.cta-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px 0 20px;
+}
+
+.cta-trust-item {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: #94A3B8;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 5px 11px;
+  white-space: nowrap;
 }
 
 /* ============================================================
@@ -1353,8 +1703,44 @@ img {
   color: var(--alm-gold);
 }
 
-.btn-cta-primary,
-.mec-banner-btn {
+/* DESTAQUE DE CUSTO-BENEFÍCIO NO BANNER MEC */
+.mec-banner-highlight {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 14px 22px;
+  min-width: 230px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(229, 181, 94, 0.18) 0%, rgba(229, 181, 94, 0.06) 100%);
+  border: 1px solid var(--alm-gold);
+  border-radius: 10px;
+  box-shadow: 0 0 22px rgba(229, 181, 94, 0.25);
+}
+
+.mec-highlight-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.mec-highlight-title {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--alm-gold);
+}
+
+.mec-highlight-text {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #FFFFFF;
+}
+
+.btn-cta-primary {
   white-space: nowrap;
   padding: 14px 28px;
   font-size: 0.95rem;
@@ -1372,8 +1758,7 @@ img {
   cursor: pointer;
 }
 
-.btn-cta-primary:hover,
-.mec-banner-btn:hover {
+.btn-cta-primary:hover {
   transform: translateY(-2px) scale(1.03);
   box-shadow: 0 0 35px rgba(229, 181, 94, 0.8), 0 8px 25px rgba(0, 0, 0, 0.5);
   background: linear-gradient(135deg, #FFD580 0%, var(--alm-gold) 100%);
@@ -1397,8 +1782,9 @@ img {
     flex-direction: column;
     text-align: center;
   }
-  .mec-banner-btn {
+  .mec-banner-highlight {
     width: 100%;
+    min-width: 0;
   }
 }
 
@@ -1530,12 +1916,53 @@ img {
   .header-cta-group {
     display: none;
   }
+  .payment-methods-grid {
+    grid-template-columns: 1fr;
+  }
+  .immediate-start-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  .partner-mec-tag {
+    display: none;
+  }
+  .cta-trust-row {
+    gap: 6px;
+  }
+  .cta-trust-item {
+    font-size: 0.7rem;
+  }
+  .btn-cta-primary,
+  .btn-cta-secondary {
+    max-width: 100%;
+    white-space: normal;
+  }
 }
 
 @media (max-width: 580px) {
   .hero-highlights-grid {
     grid-template-columns: 1fr;
     gap: 14px;
+  }
+  .hero-chancela-seal {
+    width: 100%;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .chancela-side {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+  }
+  .chancela-plus {
+    display: none;
+  }
+  .chancela-text {
+    text-align: left;
+  }
+  .chancela-mec-badge {
+    width: 100%;
+    justify-content: center;
   }
 }
 
